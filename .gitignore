@@ -1,0 +1,4 @@
+agent_social.db
+*.db
+__pycache__/
+.env
